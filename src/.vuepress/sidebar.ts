@@ -91,6 +91,20 @@ export default sidebar({
         "",
         "用户和组织体系",
         {
+          text: "登录体系",
+          prefix: "login/",
+          collapsible: COLLAPSIBLE,
+          children: [
+            "",
+            "登录",
+            "注册",
+            "忘记密码",
+            "安全设置",
+            "全局配置与个人配置",
+            "二次开发与扩展",
+          ],
+        },
+        {
           text: "权限体系",
           collapsible: COLLAPSIBLE,
           children: [
