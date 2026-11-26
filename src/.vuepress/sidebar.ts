@@ -147,6 +147,20 @@ export default sidebar({
           ],
         },
         "数据统计",
+        {
+          text: "系统配置",
+          prefix: "sys/",
+          collapsible: COLLAPSIBLE,
+          children: [
+            "",
+            "字典管理",
+            "系统配置",
+            "编码规则",
+            "文件管理",
+            "操作日志",
+            "登录日志",
+          ],
+        },
       ],
     },
     {
