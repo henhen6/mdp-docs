@@ -47,7 +47,7 @@ tag:
 | [字典管理](字典管理.md) | 控制台维护字典与字典项 | `@Echo(dictType=...)` 自动回显、`DictFacade` 查询、前端 `ApiDict` / `CellDict` 组件 | key 命名、会话级缓存与刷新 |
 | [系统配置](系统配置.md) | 引用 config/ 板块运维篇 | `ConfigService` 读取、新增自定义参数三步法 | 不可删除内置参数 |
 | [编码规则](编码规则.md) | 控制台配置规则与规则项 | `codeRuleService.generate(ruleCode, params)` | 六种规则项类型、流水归零与溢出策略 |
-| [文件管理](文件管理.md) | 两级 yml：存储平台 + `mdp.file.*` | 上传 / 分片 / 签名 URL / 打包下载 | 公开桶与白名单必配、delFile 语义 |
+| [文件管理](文件管理.md) | 两级 yml：存储平台 + `mdp.file.*` | 上传 / 分片 / 签名 URL / 打包下载、`FileFacade` 附件绑定与释放 | 公开桶与白名单必配、delFile 语义 |
 | [操作日志](操作日志.md) | yml `mdp.log.*` | `@RequestLog` 注解各参数 | 拦截规则、敏感接口关闭入参记录 |
 | [登录日志](登录日志.md) | 无需配置 | - | 运营者与个人双入口的职责边界 |
 
