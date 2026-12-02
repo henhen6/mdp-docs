@@ -147,6 +147,7 @@ export default sidebar({
           ],
         },
         "数据统计",
+        "接口幂等",
         {
           text: "系统配置",
           prefix: "sys/",
